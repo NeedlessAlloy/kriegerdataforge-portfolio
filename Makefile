@@ -538,7 +538,7 @@ clean-deep: ## Deep clean including virtual environment
 # The local code scan, Opengrep and zizmor in cicd's image by its digest, a check against accidents and branch
 # edits, never the gate, which runs from main (cicd D-085).
 SCAN_EXCLUDE ?=
-KDF_SCAN_IMAGE := ghcr.io/needlessalloy/kdf-scan@sha256:7aeaa2051ce7259a30b761ccbfc89d14f3f71aaeb8ed15fc9898f139abe14f20
+KDF_SCAN_IMAGE := ghcr.io/needlessalloy/kdf-scan@sha256:c579b7b06022dfed632bb956d6ed8468da2ba4e633399f0c472363762360d5b6
 KDF_SCAN_RULES_COMMIT := 17e31e11ebac99fb7dfe1cd288f7a32151b6f3f9
 KDF_SCAN_CALLER_SHA := 2d7259eb912e7bfaf96ea379a68b0b2c35926e2262d977222d839c68c58b45f2
 KDF_SCAN_ENGINE ?= docker
@@ -562,7 +562,7 @@ scan: ## Local code scan in cicd's image, before every pull request, never the g
 	  common="$$(git rev-parse --path-format=absolute --git-common-dir)"; \
 	  $(KDF_SCAN_RUN) -v "$$(git rev-parse --show-toplevel):/src:ro" -v "$$common:/git:ro" \
 	  $(kdf_scan_rules) $(KDF_SCAN_IMAGE) scan $(kdf_scan_mode) \
-	  --git-dir "/git$${own#"$$common"}" --autocrlf "$$(git config core.autocrlf)" --pinned "sha256:7aeaa2051ce7259a30b761ccbfc89d14f3f71aaeb8ed15fc9898f139abe14f20" \
+	  --git-dir "/git$${own#"$$common"}" --autocrlf "$$(git config core.autocrlf)" --pinned "sha256:c579b7b06022dfed632bb956d6ed8468da2ba4e633399f0c472363762360d5b6" \
 	  --cicd-digest "$$(git -C ../kriegerdataforge-cicd show origin/main:scripts/common/SCAN_IMAGE 2>/dev/null \
 	  | sed -n 's/^digest=//p')"
 scan-setup: ## Pull cicd's scan image, the one step that uses the network, SCAN_PACK=semgrep fetching Semgrep's rules

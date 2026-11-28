@@ -29,15 +29,15 @@ permissions:
 
 jobs:
   lint-and-typecheck:
-    uses: Needless2Say/kriegerdataforge-cicd/.github/workflows/ci-nextjs-lint-typecheck.yml@main
+    uses: NeedlessAlloy/kriegerdataforge-cicd/.github/workflows/ci-nextjs-lint-typecheck.yml@main
 
   build:
-    uses: Needless2Say/kriegerdataforge-cicd/.github/workflows/ci-nextjs-build.yml@main
+    uses: NeedlessAlloy/kriegerdataforge-cicd/.github/workflows/ci-nextjs-build.yml@main
     with:
       upload_artifact: true
 
   npm-audit:
-    uses: Needless2Say/kriegerdataforge-cicd/.github/workflows/ci-npm-audit.yml@main
+    uses: NeedlessAlloy/kriegerdataforge-cicd/.github/workflows/ci-npm-audit.yml@main
 
   # KDF house style (ADR D-003 toolchain split): kdf-fmt owns Python formatting + style for
   # the scripts/ tree. The lane installs only kdf-fmt (stdlib only), from its line in
@@ -46,11 +46,11 @@ jobs:
   # one job lane for public repos (cicd D-044), which leaves no artifact, the shared lane's fetch refusing a
   # public caller's mirror of the private formatter.
   style:
-    uses: Needless2Say/kriegerdataforge-cicd/.github/workflows/ci-kdf-fmt-public.yml@main
+    uses: NeedlessAlloy/kriegerdataforge-cicd/.github/workflows/ci-kdf-fmt-public.yml@main
     secrets: inherit
 
   secret-scan:
-    uses: Needless2Say/kriegerdataforge-cicd/.github/workflows/secret-scan.yml@main
+    uses: NeedlessAlloy/kriegerdataforge-cicd/.github/workflows/secret-scan.yml@main
 
   version-check:
     name: Version check
@@ -61,7 +61,7 @@ jobs:
 
       - uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
         with:
-          repository: Needless2Say/kriegerdataforge-cicd
+          repository: NeedlessAlloy/kriegerdataforge-cicd
           ref: main
           path: .cicd
 

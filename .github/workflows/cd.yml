@@ -11,7 +11,7 @@
 # settings, which corrupts the build.
 #
 # ⚠ OWNER PREREQUISITES before the first deploy (see the PL-072 checklist):
-#   1. Add "Needless2Say/kriegerdataforge-portfolio": { "github-pages": ["Needless2Say"] }
+#   1. Add "NeedlessAlloy/kriegerdataforge-portfolio": { "github-pages": ["NeedlessAlloy"] }
 #      to kriegerdataforge-cicd/scripts/deployer_registry.json (else authorize fails closed).
 #   2. Settings → Environments → github-pages → Required reviewers.
 #   3. Add the NEXT_PUBLIC_EMAILJS_* repo secrets (else the live contact form no-ops).
@@ -55,7 +55,7 @@ jobs:
       - name: Check out deployer registry (kriegerdataforge-cicd)
         uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
         with:
-          repository: Needless2Say/kriegerdataforge-cicd
+          repository: NeedlessAlloy/kriegerdataforge-cicd
           ref: main
           sparse-checkout: scripts
           path: _kdf_cicd

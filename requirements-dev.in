@@ -5,4 +5,4 @@
 # kdf-fmt tracks main (cicd D-054), and this line is its one declaration. The
 # reusable style lane reads its ref from here, and `make ci-style` reinstalls from
 # it before each check, so the local check and CI run the same formatter.
-kdf-fmt @ git+https://github.com/Needless2Say/kriegerdataforge-fmt.git@main
+kdf-fmt @ git+https://github.com/NeedlessAlloy/kriegerdataforge-fmt.git@main

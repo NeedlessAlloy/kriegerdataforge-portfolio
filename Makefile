@@ -538,9 +538,9 @@ clean-deep: ## Deep clean including virtual environment
 # The local code scan, Opengrep and zizmor in cicd's image by its digest, a check against accidents and branch
 # edits, never the gate, which runs from main (cicd D-085).
 SCAN_EXCLUDE ?=
-KDF_SCAN_IMAGE := ghcr.io/needless2say/kdf-scan@sha256:7aeaa2051ce7259a30b761ccbfc89d14f3f71aaeb8ed15fc9898f139abe14f20
+KDF_SCAN_IMAGE := ghcr.io/needlessalloy/kdf-scan@sha256:7aeaa2051ce7259a30b761ccbfc89d14f3f71aaeb8ed15fc9898f139abe14f20
 KDF_SCAN_RULES_COMMIT := 17e31e11ebac99fb7dfe1cd288f7a32151b6f3f9
-KDF_SCAN_CALLER_SHA := d816ce5c870b0d821e71587c12507dc58d9d23f09318376b0b067742ff063949
+KDF_SCAN_CALLER_SHA := 2d7259eb912e7bfaf96ea379a68b0b2c35926e2262d977222d839c68c58b45f2
 KDF_SCAN_ENGINE ?= docker
 KDF_SCAN_RULES ?= $(HOME)/.cache/kdf-scan/semgrep-rules.git
 # the rule pack, empty for KDF's rules and zizmor alone, or semgrep for Semgrep's rules beside them, named on each

@@ -8,10 +8,10 @@ export const KDF_INFO = {
 	founder: "Arthur Krieger",
 	since: "2025",
 	links: {
-		github:   "https://github.com/Needless2Say",
+		github:   "https://github.com/NeedlessAlloy",
 		linkedin: "https://www.linkedin.com/in/arthur-krieger-3b986220a/",
 		email:    "kriegear@umich.edu",
-		portfolio: "https://needless2say.github.io/arthurs-portfolio",
+		portfolio: "https://needlessalloy.github.io/arthurs-portfolio",
 	},
 } as const;
 

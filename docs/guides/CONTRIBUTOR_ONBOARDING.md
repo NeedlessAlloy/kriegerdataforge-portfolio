@@ -33,7 +33,7 @@ You do **not** need Docker or Python for everyday UI work, Node + npm + Make is 
 ## 2. Clone & install
 
 ```bash
-git clone https://github.com/Needless2Say/kriegerdataforge-portfolio.git
+git clone https://github.com/NeedlessAlloy/kriegerdataforge-portfolio.git
 cd kriegerdataforge-portfolio
 
 make setup      # checks Node, then runs `npm install`

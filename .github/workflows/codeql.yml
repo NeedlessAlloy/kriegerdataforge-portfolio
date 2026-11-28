@@ -33,7 +33,7 @@ jobs:
       actions: read
       contents: read
       security-events: write
-    uses: Needless2Say/kriegerdataforge-cicd/.github/workflows/ci-codeql.yml@main
+    uses: NeedlessAlloy/kriegerdataforge-cicd/.github/workflows/ci-codeql.yml@main
     with:
       language: javascript-typescript
       config_file: ./.github/codeql/codeql-config.yml

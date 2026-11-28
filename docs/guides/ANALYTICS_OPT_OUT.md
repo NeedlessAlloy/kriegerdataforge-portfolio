@@ -33,7 +33,7 @@ Reload the page and analytics resumes.
 `localStorage` belongs to an origin, the scheme and host, not to a path, so the flag only
 carries over to the personal portfolio while the two sites are served from the same origin.
 This site now deploys at `https://kriegerdataforge.com`. If the personal portfolio is still
-served from `https://needless2say.github.io` (or any other origin), the two no longer share
+served from `https://needlessalloy.github.io` (or any other origin), the two no longer share
 `localStorage`, and the flag has to be set separately on each site until they are unified
 under one origin again.
 

@@ -2,7 +2,7 @@
 
 > The ecosystem vocabulary, coined KDF terms, ID prefixes, acronyms, and tool shorthand, is
 > defined once in the hub's canonical glossary,
-> [`docs/reference/GLOSSARY.md`](https://github.com/Needless2Say/kriegerdataforge/blob/main/docs/reference/GLOSSARY.md)
+> [`docs/reference/GLOSSARY.md`](https://github.com/NeedlessAlloy/kriegerdataforge/blob/main/docs/reference/GLOSSARY.md)
 > (local checkout, [`../../../kriegerdataforge/docs/reference/GLOSSARY.md`](../../../kriegerdataforge/docs/reference/GLOSSARY.md)).
 > Read that page first. The shared process vocabulary is also in the kit glossary at the end of
 > [`../agent/AGENT_OPERATING_STANDARD.md`](../agent/AGENT_OPERATING_STANDARD.md).

@@ -231,6 +231,6 @@ Is documented in [`DOCKER.md`](DOCKER.md). The ecosystem wide Docker standard is
 ### Ecosystem canon
 
 The shared target vocabulary every repo's Makefile follows lives in the hub:
-[`docs/reference/MAKEFILE_CONVENTIONS.md`](https://github.com/Needless2Say/kriegerdataforge/blob/main/docs/reference/MAKEFILE_CONVENTIONS.md).
+[`docs/reference/MAKEFILE_CONVENTIONS.md`](https://github.com/NeedlessAlloy/kriegerdataforge/blob/main/docs/reference/MAKEFILE_CONVENTIONS.md).
 Two commands that do the same thing carry the same name everywhere. Check there before adding a
 target, and update it in the same PR if you add a genuinely new one.

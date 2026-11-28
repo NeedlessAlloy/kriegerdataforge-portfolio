@@ -89,7 +89,7 @@ live contact form silently no ops). See the PL-072 delivery checklist.
 #### Live URL
 
 The canonical URL is <https://kriegerdataforge.com>, a custom domain in front of GitHub
-Pages (`public/CNAME`, DNS pointed at `needless2say.github.io`). It is hardcoded as the
+Pages (`public/CNAME`, DNS pointed at `needlessalloy.github.io`). It is hardcoded as the
 metadata base in `src/app/layout.tsx`, `src/app/robots.ts`, and `src/app/sitemap.ts`. Keep
 all three in sync if it ever changes. The site deploys at the domain root, no `basePath`
 (`src/constants/routes.ts`).

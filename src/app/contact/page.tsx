@@ -38,7 +38,7 @@ const CHANNELS: Channel[] = [
 	},
 	{
 		label: "GitHub",
-		value: "Needless2Say",
+		value: "NeedlessAlloy",
 		href: KDF_INFO.links.github,
 		description: "Where the code lives",
 		icon: (

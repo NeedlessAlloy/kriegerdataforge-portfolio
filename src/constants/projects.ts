@@ -15,7 +15,7 @@ export const KDF_PROJECTS: Project[] = [
 		status: "live · in development",
 		category: "Identity",
 		color: "system",
-		links: { github: "https://github.com/Needless2Say" },
+		links: { github: "https://github.com/NeedlessAlloy" },
 	},
 	{
 		id: "kdf-sdk",
@@ -28,7 +28,7 @@ export const KDF_PROJECTS: Project[] = [
 		status: "in development",
 		category: "Shared Library",
 		color: "forge",
-		links: { github: "https://github.com/Needless2Say" },
+		links: { github: "https://github.com/NeedlessAlloy" },
 	},
 	{
 		id: "kdf-templates",
@@ -41,7 +41,7 @@ export const KDF_PROJECTS: Project[] = [
 		status: "in development",
 		category: "Templates",
 		color: "infra",
-		links: { github: "https://github.com/Needless2Say" },
+		links: { github: "https://github.com/NeedlessAlloy" },
 	},
 	{
 		id: "tiffanys-space",
@@ -54,7 +54,7 @@ export const KDF_PROJECTS: Project[] = [
 		status: "pre-launch",
 		category: "Storefront",
 		color: "data",
-		links: { github: "https://github.com/Needless2Say" },
+		links: { github: "https://github.com/NeedlessAlloy" },
 	},
 	{
 		id: "calorie-tracker",
@@ -67,7 +67,7 @@ export const KDF_PROJECTS: Project[] = [
 		status: "live · in development",
 		category: "Health & Fitness",
 		color: "forge",
-		links: { github: "https://github.com/Needless2Say" },
+		links: { github: "https://github.com/NeedlessAlloy" },
 	},
 	{
 		id: "kdf-terraform",
@@ -80,7 +80,7 @@ export const KDF_PROJECTS: Project[] = [
 		status: "in development",
 		category: "Infrastructure",
 		color: "infra",
-		links: { github: "https://github.com/Needless2Say" },
+		links: { github: "https://github.com/NeedlessAlloy" },
 	},
 	{
 		id: "kdf-fmt",
@@ -93,7 +93,7 @@ export const KDF_PROJECTS: Project[] = [
 		status: "in development",
 		category: "Developer Tooling",
 		color: "system",
-		links: { github: "https://github.com/Needless2Say" },
+		links: { github: "https://github.com/NeedlessAlloy" },
 	},
 	{
 		id: "video-game-db",
@@ -106,6 +106,6 @@ export const KDF_PROJECTS: Project[] = [
 		status: "planned",
 		category: "Entertainment",
 		color: "gray",
-		links: { github: "https://github.com/Needless2Say" },
+		links: { github: "https://github.com/NeedlessAlloy" },
 	},
 ];

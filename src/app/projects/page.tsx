@@ -68,7 +68,7 @@ export default function Projects() {
 							built, so the honest version says where things live instead.
 						*/}
 						<p className="text-slate-500 text-sm mb-4">
-							KriegerDataForge lives across 18 repositories. Most are private while they are still being built.
+							KriegerDataForge lives across 20 repositories. Most are private while they are still being built.
 						</p>
 						<Link
 							href={KDF_INFO.links.github}

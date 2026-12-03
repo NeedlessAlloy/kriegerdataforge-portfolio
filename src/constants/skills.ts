@@ -15,7 +15,7 @@ export const SKILL_GROUPS: SkillGroup[] = [
 	{
 		label: "Backend",
 		color: "forge",
-		skills: ["FastAPI", "Python", "SQLModel", "PostgreSQL", "Alembic", "Pydantic"],
+		skills: ["FastAPI", "Python", "SQLModel", "PostgreSQL", "Alembic", "Pydantic", "GitHub Models"],
 	},
 	{
 		label: "Identity",
@@ -25,11 +25,11 @@ export const SKILL_GROUPS: SkillGroup[] = [
 	{
 		label: "Build and Deploy",
 		color: "infra",
-		skills: ["Terraform", "GitHub Actions", "Docker", "Vercel"],
+		skills: ["Terraform", "OPA / Rego", "Terratest", "Checkov", "Trivy", "tflint", "GitHub Actions", "Docker", "Vercel"],
 	},
 	{
 		label: "Quality Gates",
 		color: "gray",
-		skills: ["pytest", "ESLint", "kdf-fmt", "CodeQL", "gitleaks"],
+		skills: ["pytest", "Mutation Testing", "Playwright", "ESLint", "kdf-fmt", "CodeQL", "gitleaks"],
 	},
 ];

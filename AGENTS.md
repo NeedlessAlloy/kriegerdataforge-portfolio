@@ -22,7 +22,7 @@ This is the **public site for KriegerDataForge (KDF)**, the smithy behind Arthur
 personal toolkit he designs and builds himself and uses only for his own apps. It explains what KDF is, what is being
 built with it, and what it is built with. An OAuth 2.0 / OIDC identity provider (the `kriegerdataforge` hub), shared
 Python and npm packages (the Python SDK is the one every app backend installs), templates that new apps start from,
-Terraform infrastructure, and the apps on top of them, across 18 repositories. The aesthetic is dark industrial, amber forge fire with purple/blue bit accents.
+Terraform infrastructure, and the apps on top of them, across 20 repositories. The aesthetic is dark industrial, amber forge fire with purple/blue bit accents.
 
 **Copy rule, and it is not negotiable.** This site is one person's personal project, built by
 himself. A site that reads like a business he runs on the side creates a problem that no amount of

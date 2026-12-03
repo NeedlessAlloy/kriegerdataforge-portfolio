@@ -16,7 +16,7 @@ export default function Footer() {
 						</span>
 						<span>forge · personal</span>
 					</div>
-					<span className="hidden sm:inline">repos · 18</span>
+					<span className="hidden sm:inline">repos · 20</span>
 					<span className="hidden sm:inline">stack · fastapi + next.js</span>
 					<span>building · since {KDF_INFO.since}</span>
 				</div>

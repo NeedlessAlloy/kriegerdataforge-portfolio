@@ -10,12 +10,12 @@ import { useLoaderSeen } from "@/utils/useLoaderSeen";
 /*
 	A number that arrives in binary and decodes itself into decimal.
 
-	The home page says 18 repositories, and for its first moment on screen it
-	reads 10010, which is 18 in binary, before the digits scramble and settle.
+	The home page says 20 repositories, and for its first moment on screen it
+	reads 10100, which is 20 in binary, before the digits scramble and settle.
 
 	The real number is the only text in the page. The binary and the scramble
 	are painted by a pseudo element reading a data attribute, which is not page
-	text, so search engines index 18 and a screen reader reads 18, never 10010.
+	text, so search engines index 20 and a screen reader reads 20, never 10100.
 
 	Driven straight through the DOM rather than through React state. Arming has
 	to happen at mount, before the hero is visible, and setting state inside an
@@ -98,7 +98,7 @@ export default function BinaryStat({ value, className }: BinaryStatProps) {
 	const seen = useLoaderSeen();
 	const numeric = /^\d+$/.test(value);
 
-	// Armed at mount, while the hero is still transparent, so 18 is never seen first.
+	// Armed at mount, while the hero is still transparent, so 20 is never seen first.
 	useEffect(() => {
 		const slot = slotRef.current;
 		if (!slot || !numeric || prefersReducedMotion() || hasPlayed(statId(value))) return;

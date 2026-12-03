@@ -41,12 +41,12 @@ const MILESTONES = [
 	{
 		year: "2026",
 		title: "Single sign on for my apps",
-		desc: "Turned the shared backend into an OAuth 2.0 and OIDC identity provider with a hosted login page, so every app gets single sign on instead of each one growing its own.",
+		desc: "Turned the shared backend into an OAuth 2.0 and OIDC identity provider with a hosted login page, so every app gets single sign on instead of each one growing its own. It went live in production on June 18, 2026, and single sign on across my apps followed in September.",
 	},
 	{
 		year: "2026 →",
 		title: "Apps on top",
-		desc: "It spans 18 repositories now. The nutrition tracker and a boutique storefront for my sister are the two apps being built on it, and the tracker is deployed and in use. A game catalog is planned after them.",
+		desc: "It spans 20 repositories now. The nutrition tracker and a boutique storefront for my sister are the two apps being built on it, and the tracker is deployed and in use. A game catalog is planned after them.",
 	},
 ];
 

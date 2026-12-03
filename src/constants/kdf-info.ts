@@ -21,7 +21,7 @@ export const KDF_INFO = {
 	exactly the kind of thing that makes a personal project read like a company.
 */
 export const STATS = [
-	{ value: "18",           label: "Repositories" },
+	{ value: "20",           label: "Repositories" },
 	{ value: "OIDC",         label: "Identity Provider" },
 	{ value: "Python + npm", label: "Shared Packages" },
 	{ value: "Terraform",    label: "Infrastructure" },

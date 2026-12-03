@@ -10,7 +10,7 @@ export const KDF_INFO = {
 	links: {
 		github:   "https://github.com/NeedlessAlloy",
 		linkedin: "https://www.linkedin.com/in/arthur-krieger-3b986220a/",
-		email:    "kriegear@umich.edu",
+		email:    "arthur.e.krieger@gmail.com",
 		portfolio: "https://needlessalloy.github.io/arthurs-portfolio",
 	},
 } as const;
